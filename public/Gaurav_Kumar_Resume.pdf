@@ -1,0 +1,97 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6847 >>
+stream
+BT /F2 20.0 Tf 0.080 0.090 0.120 rg 42.0 762.0 Td (GAURAV KUMAR) Tj ET
+BT /F2 10.0 Tf 0.650 0.050 0.100 rg 42.0 747.0 Td (Aspiring Data Science, DevOps & Cloud, AI Prompt Engineer and Developer) Tj ET
+BT /F1 8.5 Tf 0.250 0.270 0.320 rg 42.0 734.0 Td (Vadodara, Gujarat, India  |  gaurav.connect2003@gmail.com) Tj ET
+BT /F1 8.5 Tf 0.250 0.270 0.320 rg 42.0 723.0 Td (github.com/Gaurav-Builds  |  linkedin.com/in/gaurav-kumar-2688771b3  |  x.com/gauravkumaerz7) Tj ET
+BT /F2 10.5 Tf 0.650 0.050 0.100 rg 42.0 709.0 Td (PROFESSIONAL SUMMARY) Tj ET
+0.750 0.080 0.120 RG 0.90 w 42.0 705.0 m 570.0 705.0 l S
+BT /F1 8.8 Tf 0.150 0.160 0.200 rg 42.0 692.0 Td (Junior Developer at Neptune Technolab Pvt Ltd with prior industry experience as a Data Science Intern at) Tj ET
+BT /F1 8.8 Tf 0.150 0.160 0.200 rg 42.0 680.4 Td (Brizitech Infotech Solutions Pvt. Ltd. Hands-on across Docker containerization, GitHub Actions CI/CD) Tj ET
+BT /F1 8.8 Tf 0.150 0.160 0.200 rg 42.0 668.8 Td (pipelines, Nginx reverse proxy configuration, AWS EC2/S3 deployment, Python exploratory data analysis) Tj ET
+BT /F1 8.8 Tf 0.150 0.160 0.200 rg 42.0 657.2 Td (\(EDA\), and AI prompt engineering.) Tj ET
+BT /F2 10.5 Tf 0.650 0.050 0.100 rg 42.0 635.6 Td (EXPERIENCE) Tj ET
+0.750 0.080 0.120 RG 0.90 w 42.0 631.6 m 570.0 631.6 l S
+BT /F2 9.2 Tf 0.120 0.140 0.180 rg 42.0 618.6 Td (Junior Developer - Neptune Technolab Pvt Ltd) Tj ET
+BT /F1 8.5 Tf 0.350 0.370 0.420 rg 496.0 618.6 Td (Dec 2026 - Present) Tj ET
+BT /F1 8.6 Tf 0.150 0.160 0.200 rg 48.0 606.6 Td (* Contributing to full-stack application development, REST API integrations, and production code) Tj ET
+BT /F1 8.6 Tf 0.150 0.160 0.200 rg 48.0 595.4 Td (delivery.) Tj ET
+BT /F1 8.6 Tf 0.150 0.160 0.200 rg 48.0 584.2 Td (* Collaborating with engineering teammates on feature builds, debugging, and deployment workflows.) Tj ET
+BT /F2 9.2 Tf 0.120 0.140 0.180 rg 42.0 571.0 Td (Data Science Intern - Brizitech Infotech Solutions Pvt. Ltd.) Tj ET
+BT /F1 8.5 Tf 0.350 0.370 0.420 rg 498.0 571.0 Td (4-Month Internship) Tj ET
+BT /F1 8.6 Tf 0.150 0.160 0.200 rg 48.0 559.0 Td (* Performed data analysis, preprocessing, cleaning, transformation, and exploratory data analysis) Tj ET
+BT /F1 8.6 Tf 0.150 0.160 0.200 rg 48.0 547.8 Td (\(EDA\) using Python.) Tj ET
+BT /F1 8.6 Tf 0.150 0.160 0.200 rg 48.0 536.6 Td (* Applied statistical and machine learning fundamentals to derive insights and solve data-driven) Tj ET
+BT /F1 8.6 Tf 0.150 0.160 0.200 rg 48.0 525.4 Td (problems.) Tj ET
+BT /F1 8.6 Tf 0.150 0.160 0.200 rg 48.0 514.2 Td (* Collaborated with the team to gather requirements and deliver assigned data science tasks on) Tj ET
+BT /F1 8.6 Tf 0.150 0.160 0.200 rg 48.0 503.0 Td (schedule.) Tj ET
+BT /F2 10.5 Tf 0.650 0.050 0.100 rg 42.0 481.8 Td (EDUCATION) Tj ET
+0.750 0.080 0.120 RG 0.90 w 42.0 477.8 m 570.0 477.8 l S
+BT /F2 9.0 Tf 0.120 0.140 0.180 rg 42.0 464.8 Td (B.Tech in Computer Engineering - Parul University, Vadodara, Gujarat) Tj ET
+BT /F1 8.5 Tf 0.350 0.370 0.420 rg 508.0 464.8 Td (2022 - 2026) Tj ET
+BT /F2 9.0 Tf 0.120 0.140 0.180 rg 42.0 452.8 Td (Diploma in Computer Science and Engineering - Usha Martin University, Jharkhand) Tj ET
+BT /F1 8.5 Tf 0.350 0.370 0.420 rg 508.0 452.8 Td (2021 - 2024) Tj ET
+BT /F2 9.0 Tf 0.120 0.140 0.180 rg 42.0 440.8 Td (10th \(CBSE\) - Star International School, Basila, Jharkhand) Tj ET
+BT /F1 8.5 Tf 0.350 0.370 0.420 rg 535.0 440.8 Td (2021) Tj ET
+BT /F2 10.5 Tf 0.650 0.050 0.100 rg 42.0 424.8 Td (TECHNICAL SKILLS) Tj ET
+0.750 0.080 0.120 RG 0.90 w 42.0 420.8 m 570.0 420.8 l S
+BT /F1 8.5 Tf 0.150 0.160 0.200 rg 44.0 407.8 Td (* DevOps & Infra \(Hands-On\): Docker, Git, GitHub, Jenkins, GitHub Actions, Nginx, CI/CD, Linux, Shell) Tj ET
+BT /F1 8.5 Tf 0.150 0.160 0.200 rg 44.0 396.8 Td (Scripting) Tj ET
+BT /F1 8.5 Tf 0.150 0.160 0.200 rg 44.0 385.8 Td (* Data & AI \(Core / Hands-On\): Python, Pandas, NumPy, Matplotlib, EDA, Prompt Engineering, Structured) Tj ET
+BT /F1 8.5 Tf 0.150 0.160 0.200 rg 44.0 374.8 Td (LLM Outputs) Tj ET
+BT /F1 8.5 Tf 0.150 0.160 0.200 rg 44.0 363.8 Td (* Web & Languages \(Core / Hands-On\): JavaScript, React, Node.js, HTML, CSS, Java, C, C++) Tj ET
+BT /F1 8.5 Tf 0.150 0.160 0.200 rg 44.0 352.8 Td (* Cloud & Databases \(Foundational\): AWS \(EC2, S3 - Basics\), MySQL, MongoDB \(Basics\), ML Fundamentals) Tj ET
+BT /F2 10.5 Tf 0.650 0.050 0.100 rg 42.0 331.8 Td (KEY PROJECTS) Tj ET
+0.750 0.080 0.120 RG 0.90 w 42.0 327.8 m 570.0 327.8 l S
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 314.8 Td (* Production Node.js Application - Docker + Nginx + CI/CD: Containerized a Node.js service with Docker,) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 304.0 Td (configured Nginx as a reverse proxy, and automated deployment via GitHub Actions CI/CD.) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 293.2 Td (* AWS Cloud Deployment Project: Provisioned AWS EC2 Linux compute with key-based SSH access and Amazon) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 282.4 Td (S3 for scalable object storage.) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 271.6 Td (* MERN Code Compiler: Built a browser code compiler using MongoDB, Express.js, React.js, and Node.js) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 260.8 Td (with REST APIs and responsive workspace.) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 250.0 Td (* J.A.R.V.I.S AI Assistant: Developed a voice-controlled Python assistant for desktop workflow) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 239.2 Td (automation and information retrieval.) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 228.4 Td (* Gaurav Shopping Mart \(E-Commerce\): Designed a responsive storefront with dynamic JavaScript shopping) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 217.6 Td (cart state and live subtotal updates.) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 206.8 Td (* Arduino Home Automation & GSM Fault Alert Suite: Built Bluetooth Android appliance automation and) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 196.0 Td (embedded GSM transformer fault SMS alert monitoring.) Tj ET
+BT /F2 10.5 Tf 0.650 0.050 0.100 rg 42.0 175.2 Td (CERTIFICATIONS, LEADERSHIP & STRENGTHS) Tj ET
+0.750 0.080 0.120 RG 0.90 w 42.0 171.2 m 570.0 171.2 l S
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 158.2 Td (* Cloud Computing Training, InternsElite \(May - Jul 2026\) - IaaS/PaaS/SaaS, virtualization, networking,) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 147.4 Td (security. ID: CC/26/T8/TC-18734.) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 136.6 Td (* Training & Placement Cell Coordinator & Team Lead - Coordinated campus recruitment drives, placement) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 125.8 Td (records, and university event teams.) Tj ET
+BT /F1 8.4 Tf 0.150 0.160 0.200 rg 44.0 115.0 Td (* Strengths: Problem Solving * Leadership * Quick Learner * Adaptability * Teamwork) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7295
+%%EOF

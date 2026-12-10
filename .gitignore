@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Local environment & Vercel metadata
+.env
+.env.*
+.vercel/
+
+# Starter archive folder (not part of BUILDSWITHGAURAV app)
+Netflix_portfolio-main/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
