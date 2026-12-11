@@ -99,10 +99,10 @@ function ProjectScreen3D({ project, index, zPos, onSelectProject }) {
 }
 
 export default function CinemaTunnel({ projects, onSelectProject }) {
-  // Architectural ribs spanning z = -26 to z = -114
+  // Architectural ribs spanning z = -26 to z = -118
   const ribPositions = useMemo(() => {
     const arr = [];
-    for (let z = -26; z >= -114; z -= 8) {
+    for (let z = -26; z >= -118; z -= 8) {
       arr.push(z);
     }
     return arr;
@@ -159,7 +159,7 @@ export default function CinemaTunnel({ projects, onSelectProject }) {
           key={`${project.id}-${index}`}
           project={project}
           index={index}
-          zPos={-34 - index * 14}
+          zPos={-34 - index * 11}
           onSelectProject={onSelectProject}
         />
       ))}

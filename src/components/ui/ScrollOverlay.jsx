@@ -339,7 +339,7 @@ export default function ScrollOverlay({
                   className="nf-icon-circle"
                   style={{ width: 30, height: 30 }}
                   disabled={activeProjectIndex === 0}
-                  onClick={() => onJumpChapter(0.28 + Math.max(0, activeProjectIndex - 1) * 0.06, 'projects')}
+                  onClick={() => onJumpChapter(0.28 + Math.max(0, activeProjectIndex - 1) * 0.045, 'projects')}
                   title="Previous Project"
                 >
                   <ChevronLeft size={15} />
@@ -351,7 +351,7 @@ export default function ScrollOverlay({
                   disabled={activeProjectIndex === orderedProjects.length - 1}
                   onClick={() =>
                     onJumpChapter(
-                      0.28 + Math.min(orderedProjects.length - 1, activeProjectIndex + 1) * 0.06,
+                      0.28 + Math.min(orderedProjects.length - 1, activeProjectIndex + 1) * 0.045,
                       'projects'
                     )
                   }

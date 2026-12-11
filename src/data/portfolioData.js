@@ -12,14 +12,12 @@ export const PORTFOLIO_DATA = {
     currentCompany: 'ASPIRING DATA SCIENCE, DEVOPS & CLOUD, AI PROMPT ENGINEER AND DEVELOPER',
     heroTitle: 'BUILDING RELIABLE SOFTWARE, CLOUD & AI SYSTEMS',
     heroSubtitle:
-      'Aspiring Data Science, DevOps & Cloud, AI Prompt Engineer and Developer with hands-on experience in Python data workflows, LLM prompt engineering, Docker, CI/CD pipelines, Nginx, and AWS deployment.',
+      'Aspiring Data Science, DevOps & Cloud, AI Prompt Engineer and Developer with hands-on experience in Deep Learning (PyTorch CNNs), Generative AI (Stable Diffusion), Python data workflows, LLM prompt engineering, Docker, CI/CD pipelines, Nginx, and AWS deployment.',
     statusBadge: 'Aspiring Data Science, DevOps & Cloud, AI Prompt Engineer and Developer • Open to Roles',
     year: '2026',
     credentialTag: 'B.TECH CSE • 2026',
     location: 'Vadodara, Gujarat, India',
     email: 'gaurav.connect2003@gmail.com',
-    // Optional: paste a Formspree / Web3Forms endpoint URL to enable direct POST submissions.
-    // When empty, the contact form opens a pre-filled mailto: draft + copyable message so nothing is ever lost.
     contactEndpoint: '',
     resumeUrl: '/Gaurav_Kumar_Resume.pdf',
     resumeFileName: 'Gaurav_Kumar_Resume.pdf',
@@ -36,10 +34,12 @@ export const PORTFOLIO_DATA = {
       id: 'recruiter',
       label: 'Recruiter',
       color: '#E50914',
-      focus: 'Production Experience, Cloud/DevOps & Leadership',
+      focus: 'Production Experience, Cloud/DevOps, Deep Learning & Generative AI',
       pitch:
-        'Currently a Junior Developer at Neptune Technolab Pvt Ltd (B.Tech CSE, 2026) with prior Data Science Internship experience, Cloud certification (CC/26/T8/TC-18734), and T&P leadership.',
+        'Currently a Junior Developer at Neptune Technolab Pvt Ltd (B.Tech CSE, 2026) with prior Data Science Internship experience, live Deep Learning & Generative AI web apps, Cloud certification (CC/26/T8/TC-18734), and T&P leadership.',
       priorityProjectIds: [
+        'emotion-detection-cnn',
+        'diffustudio-ai',
         'prod-nodejs-cicd',
         'aws-cloud-deploy',
         'mern-code-compiler',
@@ -47,7 +47,7 @@ export const PORTFOLIO_DATA = {
         'gaurav-shopping-mart',
         'iot-arduino-systems',
       ],
-      highlightSkills: [1, 2, 3, 6, 7],
+      highlightSkills: [1, 2, 3, 5, 9],
     },
     {
       id: 'devops',
@@ -55,10 +55,12 @@ export const PORTFOLIO_DATA = {
       color: '#0071EB',
       focus: 'Docker, Nginx, GitHub Actions CI/CD & AWS',
       pitch:
-        'Focused on repeatable deployments: Docker containerization, Nginx reverse-proxy routing, automated GitHub Actions CI/CD pipelines, and AWS EC2/S3 provisioning.',
+        'Focused on repeatable deployments: Docker containerization, Nginx reverse-proxy routing, automated GitHub Actions CI/CD pipelines, Vercel cloud deployments, and AWS EC2/S3 provisioning.',
       priorityProjectIds: [
         'prod-nodejs-cicd',
         'aws-cloud-deploy',
+        'emotion-detection-cnn',
+        'diffustudio-ai',
         'mern-code-compiler',
         'jarvis-ai-assistant',
         'iot-arduino-systems',
@@ -70,10 +72,12 @@ export const PORTFOLIO_DATA = {
       id: 'ai',
       label: 'Data & AI',
       color: '#F59E0B',
-      focus: 'Python EDA, ML Fundamentals & Prompt Engineering',
+      focus: 'PyTorch CNNs, Generative AI (Stable Diffusion), Python EDA & LLMs',
       pitch:
-        'Hands-on Data Science Internship background in Python data cleaning, preprocessing, and EDA, paired with voice-driven AI desktop automation and structured LLM prompting.',
+        'Hands-on Data Science Internship background paired with custom PyTorch CNN computer vision (72.2% FER-2013 accuracy with Grad-CAM & ONNX Web), GPU-optimized Stable Diffusion studio engineering, and voice-driven AI automation.',
       priorityProjectIds: [
+        'emotion-detection-cnn',
+        'diffustudio-ai',
         'jarvis-ai-assistant',
         'prod-nodejs-cicd',
         'mern-code-compiler',
@@ -89,8 +93,10 @@ export const PORTFOLIO_DATA = {
       color: '#10B981',
       focus: 'System Architecture, Full-Stack & Reliability',
       pitch:
-        'Full-lifecycle engineering from React/Node.js REST services and MERN execution flows to Linux shell ops, embedded GSM hardware alerts, and clean CI/CD delivery.',
+        'Full-lifecycle engineering from PyTorch/ONNX deep learning, FastAPI Generative AI, and React/Node.js REST services to Linux shell ops, embedded GSM hardware alerts, and clean CI/CD delivery.',
       priorityProjectIds: [
+        'emotion-detection-cnn',
+        'diffustudio-ai',
         'mern-code-compiler',
         'prod-nodejs-cicd',
         'aws-cloud-deploy',
@@ -98,7 +104,7 @@ export const PORTFOLIO_DATA = {
         'iot-arduino-systems',
         'gaurav-shopping-mart',
       ],
-      highlightSkills: [1, 6, 7, 4, 10],
+      highlightSkills: [1, 5, 6, 7, 9],
     },
   ],
 
@@ -123,11 +129,60 @@ export const PORTFOLIO_DATA = {
     { id: 'finale', label: '06 Contact', progress: 1.0 },
   ],
 
-  // Tip: Set liveUrl to a verified deployed URL when live, and update repoUrl with each exact repository slug.
   projects: [
     {
-      id: 'prod-nodejs-cicd',
+      id: 'emotion-detection-cnn',
       episode: 'EP 01',
+      title: 'EMOTION DETECTION CNN',
+      subtitle: 'Real-Time Facial Expression Recognition (PyTorch CUDA + ONNX Web)',
+      category: 'Deep Learning & Computer Vision',
+      year: '2026',
+      stackBadge: 'PyTorch • OpenCV • ONNX',
+      statusBadge: 'LIVE AI WEB APP',
+      accent: '#6366F1',
+      secondary: '#22D3EE',
+      tags: ['PyTorch CUDA', 'Residual SE-CNN', 'ONNX Runtime Web', 'OpenCV YuNet', 'Flask'],
+      architectureFlow: ['YuNet Face', '48×48 Gray', 'Res-SE CNN', 'Grad-CAM', 'Live Web UI'],
+      summary:
+        'Designed and trained a custom 4-stage Residual Squeeze-and-Excitation CNN (5.25M params) on FER-2013 achieving 72.17% TTA test accuracy (beating the ~65.5% human benchmark), with Grad-CAM explainability, real-time live camera detection, and a 100% in-browser ONNX Runtime Web deployment.',
+      highlights: [
+        'Trained custom 4-stage Residual SE-CNN on FER-2013 (RTX 3050 AMP + OneCycleLR) achieving 72.17% TTA accuracy and 91.1% Happy F1',
+        'Built dual-mode live camera emotion tracking (direct OpenCV MJPEG GPU stream + browser WebRTC) with EMA smoothing, mood analytics & Grad-CAM heatmaps',
+        'Exported PyTorch weights to ONNX (2.26e-6 logit parity) for zero-latency, privacy-first in-browser inference on Vercel',
+      ],
+      liveUrl: 'https://emotion-detection-cnn.vercel.app',
+      repoUrl: 'https://github.com/Gaurav-Builds/emotion-detection-cnn',
+      repoLabel: 'View on GitHub',
+      visualPattern: 'waveform',
+    },
+    {
+      id: 'diffustudio-ai',
+      episode: 'EP 02',
+      title: 'DIFFUSTUDIO — STABLE DIFFUSION',
+      subtitle: 'Text-to-Image & Img2Img AI Studio (Local 4GB GPU + Vercel Cloud)',
+      category: 'Generative AI & Full-Stack',
+      year: '2026',
+      stackBadge: 'PyTorch • Diffusers • React',
+      statusBadge: 'LIVE AI STUDIO',
+      accent: '#8B5CF6',
+      secondary: '#EC4899',
+      tags: ['Stable Diffusion', 'PyTorch CUDA', 'FastAPI', 'React + Vite', 'Vercel'],
+      architectureFlow: ['CLIP Prompt', 'Latent U-Net', 'VAE Decode', 'FastAPI / Cloud', 'React Studio'],
+      summary:
+        'Built a full-stack Text-to-Image and Image-to-Image Stable Diffusion studio supporting both local RTX 3050 4GB VRAM GPU inference (FP16, model CPU offloading, attention/VAE slicing, live SSE progress) and a 24/7 Vercel serverless cloud deployment powered by Hugging Face Inference.',
+      highlights: [
+        'Engineered 4GB VRAM optimizations (FP16, model CPU offload, attention & VAE slicing) achieving ~6.9s 512x512 SD-Turbo renders on RTX 3050',
+        'Built React + Vite AI Studio with 10 style presets, negative prompt templates, Img2Img denoising strength, side-by-side comparison, and PNG metadata gallery',
+        'Included an automated CLIP-score, latency, and peak VRAM model comparison benchmark suite plus live Vercel Cloud deployment (SDXL, FLUX.1 Schnell, SD 3.5)',
+      ],
+      liveUrl: 'https://diffustudio-ai.vercel.app',
+      repoUrl: 'https://github.com/Gaurav-Builds/Text-to-Image-Generation-Using-Stable-Diffusion',
+      repoLabel: 'View on GitHub',
+      visualPattern: 'waveform',
+    },
+    {
+      id: 'prod-nodejs-cicd',
+      episode: 'EP 03',
       title: 'PRODUCTION NODE.JS CI/CD',
       subtitle: 'Docker + Nginx Reverse Proxy + GitHub Actions Pipeline',
       category: 'DevOps Architecture',
@@ -146,13 +201,13 @@ export const PORTFOLIO_DATA = {
         'Configured Nginx reverse-proxy routing for clean upstream traffic handling',
       ],
       liveUrl: null,
-      repoUrl: 'https://github.com/Gaurav-Builds?tab=repositories',
-      repoLabel: 'Browse on GitHub',
+      repoUrl: 'https://github.com/Gaurav-Builds/devops-app',
+      repoLabel: 'View on GitHub',
       visualPattern: 'pipeline',
     },
     {
       id: 'aws-cloud-deploy',
-      episode: 'EP 02',
+      episode: 'EP 04',
       title: 'AWS CLOUD DEPLOYMENT',
       subtitle: 'EC2 Compute Provisioning & Amazon S3 Storage Setup',
       category: 'Cloud Infrastructure',
@@ -177,7 +232,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: 'mern-code-compiler',
-      episode: 'EP 03',
+      episode: 'EP 05',
       title: 'MERN CODE COMPILER',
       subtitle: 'Browser Code Editor, REST API & Execution Workspace',
       category: 'Full-Stack Web',
@@ -196,13 +251,13 @@ export const PORTFOLIO_DATA = {
         'Built responsive layout for smooth testing across desktop and tablet screens',
       ],
       liveUrl: null,
-      repoUrl: 'https://github.com/Gaurav-Builds?tab=repositories',
-      repoLabel: 'Browse on GitHub',
+      repoUrl: 'https://github.com/Gaurav-Builds/MERN-code-compiler-project-',
+      repoLabel: 'View on GitHub',
       visualPattern: 'editor',
     },
     {
       id: 'jarvis-ai-assistant',
-      episode: 'EP 04',
+      episode: 'EP 06',
       title: 'J.A.R.V.I.S AI ASSISTANT',
       subtitle: 'Voice-Controlled Python Desktop & Prompt Automation',
       category: 'AI & Python',
@@ -221,13 +276,13 @@ export const PORTFOLIO_DATA = {
         'Applied structured output handling and iterative prompt refinement for reliability',
       ],
       liveUrl: null,
-      repoUrl: 'https://github.com/Gaurav-Builds?tab=repositories',
-      repoLabel: 'Browse on GitHub',
+      repoUrl: 'https://github.com/Gaurav-Builds/J.A.R.V.I.S-AI',
+      repoLabel: 'View on GitHub',
       visualPattern: 'waveform',
     },
     {
       id: 'gaurav-shopping-mart',
-      episode: 'EP 05',
+      episode: 'EP 07',
       title: 'GAURAV SHOPPING MART',
       subtitle: 'Responsive E-Commerce Storefront & Dynamic Cart State',
       category: 'Frontend Engineering',
@@ -246,13 +301,13 @@ export const PORTFOLIO_DATA = {
         'Structured modular DOM state updates without heavy framework overhead',
       ],
       liveUrl: null,
-      repoUrl: 'https://github.com/Gaurav-Builds?tab=repositories',
-      repoLabel: 'Browse on GitHub',
+      repoUrl: 'https://github.com/Gaurav-Builds/Gaurav-Shopping-mart',
+      repoLabel: 'View on GitHub',
       visualPattern: 'storefront',
     },
     {
       id: 'iot-arduino-systems',
-      episode: 'EP 06',
+      episode: 'EP 08',
       title: 'ARDUINO & GSM IOT SUITE',
       subtitle: 'Bluetooth Home Automation & GSM Transformer Fault Alert',
       category: 'Embedded & Android',
@@ -271,14 +326,21 @@ export const PORTFOLIO_DATA = {
         'Complemented by event-driven Android BroadcastReceiver system event handling',
       ],
       liveUrl: null,
-      repoUrl: 'https://github.com/Gaurav-Builds?tab=repositories',
-      repoLabel: 'Browse on GitHub',
+      repoUrl: 'https://github.com/Gaurav-Builds/Home-Automation-using-Ardiuno---Android',
+      repoLabel: 'View on GitHub',
       visualPattern: 'iot',
     },
   ],
 
-  // Focused top 6 engineering projects in the Resume Dossier (quality over filler)
   allResumeProjects: [
+    {
+      title: 'Emotion Detection Using CNN (PyTorch CUDA + ONNX Runtime Web)',
+      desc: 'Custom 4-stage Residual SE-CNN trained on FER-2013 (72.17% TTA test accuracy) with Grad-CAM explainability, live GPU webcam streaming, and live in-browser Vercel app (emotion-detection-cnn.vercel.app).',
+    },
+    {
+      title: 'DiffuStudio — Text-to-Image Generation Using Stable Diffusion',
+      desc: 'Full-stack Stable Diffusion txt2img & img2img AI studio with 4GB VRAM RTX 3050 FastAPI engine, CLIP evaluation benchmarks, and live Vercel Cloud deployment (diffustudio-ai.vercel.app).',
+    },
     {
       title: 'Production Node.js Application — Docker + Nginx + CI/CD',
       desc: 'Containerized Node.js service with Docker, Nginx reverse proxy, and GitHub Actions CI/CD automation.',
@@ -305,23 +367,22 @@ export const PORTFOLIO_DATA = {
     },
   ],
 
-  // Honest proficiency tiers consistent across portfolio & PDF (no arbitrary % claims)
   topSkills: [
     { rank: 1, name: 'Docker & CI/CD', category: 'DevOps', tier: 'Hands-On', desc: 'Containers, GitHub Actions, Jenkins' },
     { rank: 2, name: 'Python & EDA', category: 'Data Science', tier: 'Core', desc: 'Pandas, NumPy, Matplotlib, Data Cleaning' },
     { rank: 3, name: 'AWS (EC2 & S3)', category: 'Cloud', tier: 'Foundational', desc: 'EC2 Deployment, SSH, S3 Storage Basics' },
     { rank: 4, name: 'Linux & Shell', category: 'Systems', tier: 'Hands-On', desc: 'Linux Admin, Bash Scripting, Server Ops' },
-    { rank: 5, name: 'Prompt Engineering', category: 'AI / LLMs', tier: 'Hands-On', desc: 'Structured Outputs & Iterative Refinement' },
+    { rank: 5, name: 'Generative AI & LLMs', category: 'AI / LLMs', tier: 'Hands-On', desc: 'Stable Diffusion, Diffusers, Prompt Engineering' },
     { rank: 6, name: 'Nginx & Git', category: 'Infra', tier: 'Hands-On', desc: 'Reverse Proxy, Git Workflows, Automation' },
-    { rank: 7, name: 'React & Node.js', category: 'Web Stack', tier: 'Hands-On', desc: 'MERN Apps, REST APIs, JavaScript' },
-    { rank: 8, name: 'MySQL & MongoDB', category: 'Database', tier: 'Foundational', desc: 'MySQL Queries & MongoDB Basics' },
-    { rank: 9, name: 'ML Fundamentals', category: 'Analytics', tier: 'Foundational', desc: 'Data Preprocessing & Statistical Insights' },
+    { rank: 7, name: 'React & Node.js', category: 'Web Stack', tier: 'Hands-On', desc: 'MERN Apps, FastAPI, Flask, REST APIs' },
+    { rank: 8, name: 'MySQL & MongoDB', category: 'Database', tier: 'Foundational', desc: 'MySQL Queries, SQLite & MongoDB Basics' },
+    { rank: 9, name: 'PyTorch & CNNs', category: 'Deep Learning', tier: 'Hands-On', desc: 'CNNs, OpenCV, ONNX Web, Grad-CAM, CLIP' },
     { rank: 10, name: 'Java, C & C++', category: 'Core CS', tier: 'Core', desc: 'OOP, Problem Solving & CLI Tools' },
   ],
 
   resume: {
     summary:
-      'Junior Developer at Neptune Technolab Pvt Ltd with prior industry experience as a Data Science Intern at Brizitech Infotech Solutions Pvt. Ltd. Hands-on across Docker containerization, GitHub Actions CI/CD, Nginx reverse proxy setup, AWS EC2/S3 deployment, Python exploratory data analysis, and AI prompt workflows.',
+      'Junior Developer at Neptune Technolab Pvt Ltd with prior industry experience as a Data Science Intern at Brizitech Infotech Solutions Pvt. Ltd. Hands-on across PyTorch deep learning (CNNs, Stable Diffusion, ONNX Web), OpenCV computer vision, Docker containerization, GitHub Actions CI/CD, Nginx reverse proxy setup, AWS EC2/S3 deployment, and Python exploratory data analysis.',
     education: [
       {
         degree: 'B.Tech in Computer Engineering',
@@ -362,9 +423,9 @@ export const PORTFOLIO_DATA = {
     ],
     skillGroups: [
       { group: 'DevOps & Infra (Hands-On)', items: 'Docker, Git, GitHub, Jenkins, GitHub Actions, Nginx, CI/CD, Linux, Shell Scripting' },
-      { group: 'Data & AI (Core / Hands-On)', items: 'Python, Pandas, NumPy, Matplotlib, EDA, Prompt Engineering, Structured LLM Outputs' },
-      { group: 'Web & Languages (Core / Hands-On)', items: 'JavaScript, React, Node.js, HTML, CSS, Java, C, C++' },
-      { group: 'Cloud & Databases (Foundational)', items: 'AWS (EC2, S3 – Basics), MySQL, MongoDB (Basics), ML Fundamentals' },
+      { group: 'Deep Learning, Data & AI (Core / Hands-On)', items: 'PyTorch, CNNs, OpenCV, ONNX Runtime Web, Stable Diffusion, Pandas, NumPy, Matplotlib, EDA, Prompt Engineering' },
+      { group: 'Web & Languages (Core / Hands-On)', items: 'JavaScript, React, Node.js, FastAPI, Flask, HTML, CSS, Java, C, C++' },
+      { group: 'Cloud & Databases (Foundational)', items: 'AWS (EC2, S3 – Basics), Vercel, MySQL, MongoDB (Basics), ML Fundamentals' },
     ],
     certificationsAndLeadership: [
       'Cloud Computing Training, InternsElite (May – Jul 2026) — IaaS/PaaS/SaaS, virtualization, networking, security. Cert ID: CC/26/T8/TC-18734.',

@@ -383,8 +383,8 @@ export function createResumeTexture(profile) {
     ['INTERNSHIP', 'Data Science Intern — Brizitech Infotech'],
     ['EDUCATION', 'B.Tech CE — Parul University (2022–2026)'],
     ['DEVOPS & CLOUD', 'Docker • CI/CD • Nginx • AWS EC2 & S3'],
-    ['DATA & AI', 'Python • Pandas • EDA • Prompt Engineering'],
-    ['PROJECTS', '6 Core Engineering & IoT Case Studies'],
+    ['DATA & AI', 'PyTorch CNNs • Stable Diffusion • Python EDA'],
+    ['PROJECTS', '8 AI, Cloud, Full-Stack & IoT Case Studies'],
   ];
 
   let y = 320;

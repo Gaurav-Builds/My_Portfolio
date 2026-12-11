@@ -3,20 +3,22 @@ import { useRef } from 'react';
 import * as THREE from 'three';
 import { scrollState } from './ScrollState';
 
-// Waypoints defining the continuous 3D camera journey from Intro -> Billboard -> Tunnel -> Top10 -> Resume -> Finale
+// Waypoints defining the continuous 3D camera journey from Intro -> Billboard -> Tunnel (8 Projects) -> Top10 -> Resume -> Finale
 const CAMERA_WAYPOINTS = [
   { p: 0.0, pos: [0, 0.5, 12.6], look: [0, 0.55, -6] },
   { p: 0.10, pos: [0, 0.45, 1.5], look: [0, 0.35, -18] },
   { p: 0.19, pos: [-1.8, 0.5, -10.5], look: [1.2, 0.3, -20] },
-  { p: 0.28, pos: [1.4, 0.4, -27], look: [-2.6, 0.3, -34] }, // Ep 1 (left)
-  { p: 0.34, pos: [-1.4, 0.4, -41], look: [2.6, 0.3, -48] }, // Ep 2 (right)
-  { p: 0.40, pos: [1.4, 0.4, -55], look: [-2.6, 0.3, -62] }, // Ep 3 (left)
-  { p: 0.46, pos: [-1.4, 0.4, -69], look: [2.6, 0.3, -76] }, // Ep 4 (right)
-  { p: 0.52, pos: [1.4, 0.4, -83], look: [-2.6, 0.3, -90] }, // Ep 5 (left)
-  { p: 0.58, pos: [-1.4, 0.4, -97], look: [2.6, 0.3, -104] }, // Ep 6 (right)
-  { p: 0.67, pos: [0, 2.2, -120], look: [0, 0.4, -133] }, // Top 10 Amphitheater
+  { p: 0.28, pos: [1.4, 0.4, -27], look: [-2.6, 0.3, -34] },   // Ep 1 (left)
+  { p: 0.325, pos: [-1.4, 0.4, -38], look: [2.6, 0.3, -45] },  // Ep 2 (right)
+  { p: 0.37, pos: [1.4, 0.4, -49], look: [-2.6, 0.3, -56] },   // Ep 3 (left)
+  { p: 0.415, pos: [-1.4, 0.4, -60], look: [2.6, 0.3, -67] },  // Ep 4 (right)
+  { p: 0.46, pos: [1.4, 0.4, -71], look: [-2.6, 0.3, -78] },   // Ep 5 (left)
+  { p: 0.505, pos: [-1.4, 0.4, -82], look: [2.6, 0.3, -89] },  // Ep 6 (right)
+  { p: 0.55, pos: [1.4, 0.4, -93], look: [-2.6, 0.3, -100] },  // Ep 7 (left)
+  { p: 0.595, pos: [-1.4, 0.4, -104], look: [2.6, 0.3, -111] },// Ep 8 (right)
+  { p: 0.68, pos: [0, 2.2, -120], look: [0, 0.4, -133] },      // Top 10 Amphitheater
   { p: 0.83, pos: [-1.5, 0.8, -145], look: [2.2, 0.7, -155] }, // 3D Resume Vault
-  { p: 1.0, pos: [0, 0.9, -166], look: [0, 0.9, -182] }, // Finale Portal
+  { p: 1.0, pos: [0, 0.9, -166], look: [0, 0.9, -182] },       // Finale Portal
 ];
 
 function sampleCurve(progress, field) {
